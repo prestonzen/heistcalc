@@ -179,6 +179,15 @@ export const articles = [
     ]
   },
   {
+    "href": "/gta-6/stash-bag-glitch/",
+    "image": "/img/gta-6/gta6-stash-bag-glitch-139k.webp",
+    "title": "GTA 6 Money Glitch: Stash Bag Duplication (Crouch, Drop, Pick Up x7)",
+    "text": "Crouch, drop your stash bag, swing the camera up and pick it up, 7 times. Our $3,640 bag hit $61,880 and another $139,140. Tested on stream Nov 29.",
+    "tags": [
+      "GTA 6"
+    ]
+  },
+  {
     "href": "/gta-6/alien-bunker/",
     "image": "/img/gta-6/gta6-alien-bunker-ufo.webp",
     "title": "GTA 6 Alien Bunker Easter Egg: Location, Door Code, Light Puzzle & Reward",

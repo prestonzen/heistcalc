@@ -1,0 +1,122 @@
+---
+import Article from "../../layouts/Article.astro";
+
+type Shot = { src: string; alt: string; cap: string };
+const img = (n: string) => `/img/gta-6/gta6-stash-bag-glitch-${n}.webp`;
+const VIDEO_LONG = "";  // YouTube walkthrough ID, filled after upload
+const VIDEO_SHORT = ""; // YouTube Short ID
+const TIKTOK = "https://www.tiktok.com/@prestonzen/video/7713581981853814047";
+
+const steps: { title: string; text: string; shot?: Shot }[] = [
+  {
+    title: "1. Get a stash bag and save your game",
+    text: "Any duffel full of loot works. We did it with jewelry from a smash and grab, marked bills and a bag of narcotics. The bigger the bag you start with, the faster it grows, so use your best haul. Save the game before you start: if the bag glitches out, you can reload.",
+  },
+  {
+    title: "2. Crouch",
+    text: "Crouch where you stand. Do it somewhere quiet, away from cops and traffic. We did it outside Yasmani's vape and smoke shop and in front of a garage. Don't do it right next to your car: trying to get in the car in the middle of it broke the glitch for us.",
+  },
+  {
+    title: "3. Drop the bag from the weapon wheel",
+    text: "Open the weapon wheel, switch to the Items tab, pick the stash bag and hold the drop button. The bag lands on the ground in front of you.",
+    shot: { src: img("weapon-wheel"), alt: "GTA 6 weapon wheel Items tab with the stash bag selected, used to drop the bag for the duplication glitch", cap: "Items tab on the weapon wheel. The stash bag is at the bottom. This bag was worth $3,640 (top right)." },
+  },
+  {
+    title: "4. Don't move. Swing the camera all the way up",
+    text: "Leave the left stick alone: no walking and no standing up. Only move the camera. Point it all the way up at the sky, then bring it back down to the bag. If you don't go all the way up, the value barely changes.",
+  },
+  {
+    title: "5. Pick the bag up",
+    text: "Pick it up while you're still crouched. The value in the top-right corner jumps. Our $3,640 jewelry bag was worth $7,280 after the first pickup.",
+    shot: { src: img("first-pickup"), alt: "GTA 6 stash bag value doubled to $7,280 after the first drop and pick up", cap: "First pickup: $3,640 became $7,280." },
+  },
+  {
+    title: "6. Repeat up to 7 times",
+    text: "Drop, camera up, pick up, again and again. Stop at 7. When we pushed it to 9 or 10 times, the bag glitched and we couldn't pick it up anymore.",
+    shot: { src: img("61k"), alt: "GTA 6 stash bag worth $61,880 after repeating the duplication glitch", cap: "Five pickups later the same bag read $61,880." },
+  },
+  {
+    title: "7. Sell it",
+    text: "Take the bag to a fence. Yasmani at the vape shop buys jewelry, and the stash box in your garage lets you sell to Tyrone or Yasmani. Check both offers first: for the same $112,560 bag, Tyrone offered $112,560 and Yasmani $83,740.",
+    shot: { src: img("stash-box"), alt: "GTA 6 stash box sell menu: Tyrone $112,560 versus Yasmani $83,740 for a duplicated stash bag", cap: "Same bag, two prices. Tyrone paid full value." },
+  },
+];
+
+const runs = [
+  ["Jewelry bag, outside the vape shop", "$3,640", "$7,280 → $10,920 → $32,760 → $61,880", "One bad pickup dropped it to $31,280. We sold it to Yasmani for about $59,000."],
+  ["Narcotics + marked bills bag, garage", "About $14,000", "$28,000 on the first pickup, $139,140 after 7", "Sold through the stash box."],
+  ["Second bag, same garage", "About $6,000", "$12,000 on the first pickup, over $100,000 after 7", "Sold to Tyrone at the stash box."],
+];
+
+const faq = [
+  { q: "Does the GTA 6 stash bag duplication glitch still work?", a: "It worked for us in story mode on November 29, 2026, many times over one stream. Rockstar may patch it, so check the date on this page and the comments on our latest video." },
+  { q: "How many times can you duplicate a stash bag?", a: "7 times is the safe number. Sometimes an 8th pickup works. At 9 or 10 pickups the bag glitched for us and we couldn't pick it up again." },
+  { q: "Why didn't my bag value go up?", a: "Either you moved or stood up, or you didn't point the camera all the way up before picking the bag up. Stay crouched, don't touch the left stick, swing the camera fully up, then pick up. It isn't perfectly consistent, so some pickups add less than others." },
+  { q: "What if I can't pick the bag up?", a: "That bag is glitched. Leave the area and come back, or reload the save you made before starting. That's why you save first." },
+  { q: "Does it work with any bag?", a: "Every duffel we tried worked: jewelry, marked bills and narcotics. A bag left in your car's trunk doesn't count, it has to be the one you drop." },
+  { q: "Where should I sell the duplicated bag?", a: "Compare offers. At our garage stash box, Tyrone paid the bag's full value ($112,560) while Yasmani offered $83,740 for the same bag. Yasmani is handy for jewelry if you're already at the vape shop." },
+];
+---
+<Article
+  image={{ src: img("139k"), alt: "GTA 6 stash bag worth $139,140 after the duplication glitch", width: 1000, height: 794 }}
+  title="GTA 6 Money Glitch: Stash Bag Duplication (Crouch, Drop, Pick Up x7)"
+  h1="GTA 6 Money Glitch: How to Duplicate Your Stash Bag"
+  description="The fastest money in GTA 6 right now: crouch, drop your stash bag, swing the camera up, pick it up, repeat 7 times. Our $3,640 bag hit $61,880 and a second one $139,140. Tested on stream November 29, 2026."
+  published="2026-11-29"
+  crumbs={[{ href: "/gta-6/", label: "GTA 6" }, { href: "/gta-6/make-money/", label: "Money" }]}
+  faq={faq}
+>
+  <p>This is the fastest money we've found in GTA 6. Every time you drop a stash bag and pick it back up the right way, its value goes up. Seven pickups turn a normal haul into six figures. Every number and screenshot below is from our own game, live on stream on <strong>November 29, 2026</strong>.</p>
+  <div class="callout"><p><strong>Quick answer:</strong> with a stash bag on you, <strong>crouch</strong>, drop the bag from the <strong>Items</strong> tab of the weapon wheel, <strong>don't move</strong>, swing the camera <strong>all the way up</strong>, then pick the bag up. Repeat <strong>up to 7 times</strong> (9–10 can break the bag). Then sell it, and check both fences' offers.</p></div>
+
+  <h2>Before you start</h2>
+  <ul>
+    <li><strong>Save the game.</strong> If a bag glitches out, reload.</li>
+    <li><strong>Start with your biggest bag.</strong> The value grows from what's in it, so a $14,000 bag beats a $3,600 one.</li>
+    <li><strong>Pick a quiet spot.</strong> No cops, no traffic, and not right by your car door.</li>
+  </ul>
+
+  {steps.map((s) => (
+    <>
+      <h2>{s.title}</h2>
+      <p>{s.text}</p>
+      {s.shot && (
+        <figure style="margin:20px 0">
+          <img src={s.shot.src} alt={s.shot.alt} width="1000" height="794" loading={s === steps[2] ? "eager" : "lazy"} decoding="async" style="border-radius:8px;width:100%" />
+          <figcaption><small>{s.shot.cap}</small></figcaption>
+        </figure>
+      )}
+    </>
+  ))}
+
+  <h2>How much it made us</h2>
+  <p>Three runs from the same stream. The values are what the game showed in the corner of the screen.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Bag</th><th>Start</th><th>After the glitch</th><th>Notes</th></tr></thead>
+    <tbody>{runs.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+  </table></div>
+  <p>The growth isn't a clean doubling every time. Most good pickups added more than the last one, but now and then a pickup only added a little, or knocked the value down. That's why you stop at 7 and sell.</p>
+  <figure style="margin:20px 0">
+    <img src={img("139k")} alt="GTA 6 stash bag showing $139,140 after seven pickups" width="1000" height="794" loading="lazy" decoding="async" style="border-radius:8px;width:100%" />
+    <figcaption><small>Seven pickups: $139,140.</small></figcaption>
+  </figure>
+
+  <h2>What to do with all that money</h2>
+  <p>We ended the stream with <strong>$680,281</strong> in BuckMe Premium checking and the family savings goal of $1,000,000 in sight. If you're still on the lower limits, our <a href="/gta-6/buckme/">BuckMe and family savings calculator</a> shows what each tier holds.</p>
+  <figure style="margin:20px 0">
+    <img src={img("buckme")} alt="GTA 6 BuckMe Premium checking account showing $680,281 after using the stash bag glitch" width="1000" height="794" loading="lazy" decoding="async" style="border-radius:8px;width:100%" />
+    <figcaption><small>BuckMe after the stream: $680,281.</small></figcaption>
+  </figure>
+
+  <h2>Common problems</h2>
+  <ul>
+    <li><strong>The value didn't change:</strong> you moved, stood up, or didn't point the camera all the way up.</li>
+    <li><strong>You can't pick the bag up:</strong> it's glitched. Leave and come back, or reload your save.</li>
+    <li><strong>The value dropped:</strong> it happens now and then. Sell before you push your luck.</li>
+  </ul>
+
+  <h2>Watch it</h2>
+  <p>{VIDEO_LONG ? <>Watch the <a href={`https://www.youtube.com/watch?v=${VIDEO_LONG}`}>full stash bag glitch walkthrough</a> (9 minutes, both runs){VIDEO_SHORT && <>, or the <a href={`https://www.youtube.com/shorts/${VIDEO_SHORT}`}>2-minute version</a></>}. </> : null}It's also <a href={TIKTOK}>on TikTok</a>. More on <a href="https://www.youtube.com/@PrestonZen">prestonzen on YouTube</a>.</p>
+
+  <p>Other ways to make money: the <a href="/gta-6/make-money/">GTA 6 money per hour calculator</a>, our <a href="/gta-6/demolition-derby/">Demolition Derby cheese</a> and <a href="/gta-6/smash-and-grab/">all 16 Smash and Grab locations</a> (a good way to fill your first bag).</p>
+</Article>
