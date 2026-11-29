@@ -3,8 +3,8 @@ import Article from "../../layouts/Article.astro";
 
 type Shot = { src: string; alt: string; cap: string };
 const img = (n: string) => `/img/gta-6/gta6-stash-bag-glitch-${n}.webp`;
-const VIDEO_LONG = "";  // YouTube walkthrough ID, filled after upload
-const VIDEO_SHORT = ""; // YouTube Short ID
+const VIDEO_LONG = "4MAsERYJH-w"; // YouTube walkthrough
+const VIDEO_SHORT = "RdhDjPQ9N4U"; // YouTube Short ID
 const TIKTOK = "https://www.tiktok.com/@prestonzen/video/7713581981853814047";
 
 const steps: { title: string; text: string; shot?: Shot }[] = [
@@ -116,7 +116,7 @@ const faq = [
   </ul>
 
   <h2>Watch it</h2>
-  <p>{VIDEO_LONG ? <>Watch the <a href={`https://www.youtube.com/watch?v=${VIDEO_LONG}`}>full stash bag glitch walkthrough</a> (9 minutes, both runs){VIDEO_SHORT && <>, or the <a href={`https://www.youtube.com/shorts/${VIDEO_SHORT}`}>2-minute version</a></>}. </> : null}It's also <a href={TIKTOK}>on TikTok</a>. More on <a href="https://www.youtube.com/@PrestonZen">prestonzen on YouTube</a>.</p>
+  <p>{VIDEO_LONG && <>Watch the <a href={`https://www.youtube.com/watch?v=${VIDEO_LONG}`}>full stash bag glitch walkthrough</a> (9 minutes, both runs). </>}{VIDEO_SHORT && <>Short on time? Here's the <a href={`https://www.youtube.com/shorts/${VIDEO_SHORT}`}>2-minute version</a>. </>}It's also <a href={TIKTOK}>on TikTok</a>. More on <a href="https://www.youtube.com/@PrestonZen">prestonzen on YouTube</a>.</p>
 
   <p>Other ways to make money: the <a href="/gta-6/make-money/">GTA 6 money per hour calculator</a>, our <a href="/gta-6/demolition-derby/">Demolition Derby cheese</a> and <a href="/gta-6/smash-and-grab/">all 16 Smash and Grab locations</a> (a good way to fill your first bag).</p>
 </Article>
