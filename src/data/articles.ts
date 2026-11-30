@@ -170,6 +170,24 @@ export const articles = [
     ]
   },
   {
+    "href": "/gta-6/best-cars/",
+    "image": "/img/gta-6/gta6-taxi-dirt-road.webp",
+    "title": "GTA 6 Best Cars for Endgame: Elegy, Sultan & Canis Picks by Job",
+    "text": "The cars worth keeping after the story: the GTA+ Venturas BLVD Elegy or the Sultan to slip past roadblocks, a Canis SUV for storage and the final getaway, plus the best pick for every job.",
+    "tags": [
+      "GTA 6"
+    ]
+  },
+  {
+    "href": "/gta-6/endgame-build/",
+    "image": "/img/gta-6/gta6-jason-rifle-slung-substation.webp",
+    "title": "GTA 6 Best Endgame Build: Stats, Weapon Loadout & Garage",
+    "text": "Max Health, Stamina and Focus on Jason and Lucia, the hardest-hitting gun for every carry slot, what to keep in your trunk and the cars to drive after the credits.",
+    "tags": [
+      "GTA 6"
+    ]
+  },
+  {
     "href": "/gta-6/fastest-cars/",
     "image": "/img/gta-6/gta6-taxi-keys-bridge.webp",
     "title": "GTA 6 Fastest Cars: Top 10, Where to Find Them & What to Register",

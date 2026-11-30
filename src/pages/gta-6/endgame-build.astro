@@ -1,0 +1,92 @@
+---
+import Article from "../../layouts/Article.astro";
+
+// [slot, pick, damage stat, note] — MeowDB weapon stat menu (0-10), reported
+const loadout: [string, string, string, string][] = [
+  ["Sidearm", "Fairview Kalinga .50", "7.0 damage", "Hardest-hitting pistol on MeowDB's list"],
+  ["Longarm 1", "Fairview FF-50 rifle", "8.5 damage, 8.5 range", "Top rifle for damage and range"],
+  ["Longarm 2", "Backdoor Hobo shotgun", "8.0 damage", "For close range and car fights"],
+  ["Explosive", "Deever Tech GLR40 grenade launcher", "9.2 damage", "$15,500 at \"Expanded\" Ammu-Nations"],
+  ["Budget rifle", "Duke 556", "5.0 damage", "$1,450 at Chuck's Tackle & Shot. Guides call it the best all-rounder, though its damage is middling"],
+];
+// [stat, what it does, how to raise it]
+const stats: [string, string, string][] = [
+  ["Health", "How much damage you can take", "Workouts. The alien bunker also raises it for good."],
+  ["Stamina", "How long you can sprint, swim and climb", "Workouts. Also from the alien bunker."],
+  ["Focus", "How long slow-motion aiming lasts", "Shooting ranges, headshots, golf, pool and fishing. Also from the alien bunker."],
+];
+const faq = [
+  { q: "What is the best build in GTA 6?", a: "Max Health, Stamina and Focus on both Jason and Lucia (the alien bunker Easter egg is the fastest way), then carry a high-damage pistol, a rifle, a shotgun and a grenade launcher. Keep a spare loadout and outfits in a registered car with a big trunk, like a Canis SUV." },
+  { q: "Does GTA 6 have skills like shooting or driving?", a: "Not like GTA 5. Each character has three stats with 4 levels each: Health, Stamina and Focus (some guides call them Strength and Cardio). Guides say there's no separate driving or shooting skill to grind." },
+  { q: "How many weapons can you carry in GTA 6?", a: "Two sidearms, two longarms, one melee weapon and one explosive. The rest stays in your registered car's trunk or an Ammu-Nation locker. Owned weapons are shared across all of them." },
+  { q: "Do GTA 6 stats go down?", a: "GTABase reports that stats can decay if you stop working out. One-off boosts like the alien bunker raise the maximum for the character who did it." },
+  { q: "Do you level Jason and Lucia separately?", a: "Yes. Stats are per character, so train both. We did the alien bunker as Jason." },
+];
+---
+<Article
+  image={{ src: "/img/gta-6/gta6-jason-rifle-slung-substation.webp", alt: "Jason with a rifle slung over his back at a substation in GTA 6" }}
+  title="GTA 6 Best Endgame Build: Stats, Weapon Loadout & Garage"
+  h1="GTA 6 Best Endgame Build"
+  description="How to set up Jason and Lucia once the story's done: max Health, Stamina and Focus, the best weapon in every carry slot, what to keep in your trunk, and the cars worth keeping."
+  published="2026-11-30"
+  crumbs={[{ href: "/gta-6/", label: "GTA 6" }]}
+  faq={faq}
+  sources={[
+    { href: "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6", label: "GTABase: raising Jason and Lucia's stats" },
+    { href: "https://meowdb.com/gta6/best-weapons", label: "MeowDB: best weapons" },
+    { href: "https://meowdb.com/gta6/weapons/duke-556-assault-rifle", label: "MeowDB: Duke 556" },
+    { href: "https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/", label: "KeenGamer: trunk storage and loadouts" },
+    { href: "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained", label: "GTABase: endings (spoilers)" },
+    { href: "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333", label: "Kotaku: playing after the credits" },
+    { href: "https://www.dexerto.com/wikis/gta-6/all-gta-plus-rewards/", label: "Dexerto: GTA+ rewards" },
+  ]}
+>
+  <p>GTA 6 doesn't have a skill tree. Your "build" is three stats per character, six carry slots, and what you keep in your car. Here's how we'd set up Jason and Lucia for the final mission and for free roam after the credits.</p>
+  <div class="callout"><p><strong>Quick answer:</strong> max <strong>Health, Stamina and Focus</strong> on both characters (the <a href="/gta-6/alien-bunker/">alien bunker</a> raises all three in one go). Carry a <strong>.50 pistol, the FF-50 rifle, a Hobo shotgun and the GLR40 grenade launcher</strong>. Drive the <strong>Elegy or Sultan</strong> and keep a <strong>Canis SUV</strong> full of spare gear. More on the cars in <a href="/gta-6/best-cars/">best cars for endgame</a>.</p></div>
+
+  <h2>1. Stats: max all three, on both characters</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Stat</th><th>What it does</th><th>How to raise it</th></tr></thead>
+    <tbody>{stats.map(([s, w, h]) => <tr><td><strong>{s}</strong></td><td>{w}</td><td>{h}</td></tr>)}</tbody>
+  </table></div>
+  <ul>
+    <li><strong>4 levels per stat,</strong> tracked separately for Jason and Lucia.</li>
+    <li><strong>The shortcut:</strong> the alien bunker Easter egg on Maroon Key gave us "Max focus increased", "Max stamina increased" and "Max health increased" in one go. <a href="/gta-6/alien-bunker/">Full walkthrough with the door code.</a></li>
+    <li><strong>Focus matters most for fights.</strong> Longer slow-motion aiming makes the final mission much easier.</li>
+    <li><strong>Stats can drop</strong> if you stop working out, according to GTABase.</li>
+  </ul>
+
+  <h2>2. Weapon loadout</h2>
+  <p>You carry <strong>two sidearms, two longarms, one melee weapon and one explosive</strong>. Fill each slot with its hardest hitter:</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Slot</th><th>Pick</th><th>Stat</th><th>Note</th></tr></thead>
+    <tbody>{loadout.map(([s, p, d, n]) => <tr><td>{s}</td><td><strong>{p}</strong></td><td>{d}</td><td><small>{n}</small></td></tr>)}</tbody>
+  </table></div>
+  <p><small>Damage figures are the in-game stat bars (0–10) as listed by MeowDB. Guides don't agree on one "best gun" yet, so treat this as a strong default rather than a final ranking. For one-of-a-kind guns, see <a href="/gta-6/unique-weapons/">every unique weapon location</a>.</small></p>
+
+  <h2>3. Your trunk is your second loadout</h2>
+  <ul>
+    <li><strong>Register the car first.</strong> Only a registered personal car lets you swap loadouts and outfits from the trunk. Stolen cars lose whatever's inside if you're killed or busted.</li>
+    <li><strong>Weapons are shared</strong> across all your personal trunks and Ammu-Nation lockers, and a trunk holds up to 5 outfits.</li>
+    <li><strong>Go big for storage.</strong> Trunks hold 2 to 6 stash bags and can't be upgraded. We keep a Canis SUV as the rolling stash. The Canis Mesa is listed at 6 slots.</li>
+    <li><strong>Carry two bags.</strong> Each character can hold up to two stash bags. Use the <a href="/gta-6/stash-bag-glitch/">stash bag glitch</a> to pump up their value.</li>
+  </ul>
+
+  <h2>4. Cars to keep</h2>
+  <ul>
+    <li><strong>Daily driver:</strong> the GTA+ Venturas BLVD Elegy '90, or the Emperor Sultan without GTA+. Both are fast in the city and narrow enough for roadblocks.</li>
+    <li><strong>Storage and final getaway:</strong> a Canis SUV.</li>
+    <li>Full list and locations: <a href="/gta-6/best-cars/">GTA 6 best cars for endgame</a>.</li>
+  </ul>
+
+  <h2>5. Before the final mission</h2>
+  <ul>
+    <li><strong>Make a manual save.</strong> Some story choices in the finale change the ending, and the mission can be replayed for the other one, reportedly.</li>
+    <li><strong>Body armor and grenades</strong> are the gear guides recommend most.</li>
+    <li><strong>Spend or bank your cash.</strong> Shop discounts from GTA+ (10% at weapon, clothing and mod shops) are worth using before big purchases. See the <a href="/gta-6/make-money/">money per hour calculator</a> if you need more.</li>
+  </ul>
+
+  <h2>After the credits</h2>
+  <p>You keep playing in free roam after the ending. That's the time for 100% completion, the remaining <a href="/gta-6/collectibles/">collectibles</a>, and challenge-unlocked <a href="/gta-6/cheat-codes/">cheats</a>.</p>
+  <p><small>Our picks come from prestonzen's own playthrough. Weapon stats and mechanics come from the guides listed below.</small></p>
+</Article>

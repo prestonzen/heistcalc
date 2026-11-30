@@ -1,0 +1,112 @@
+---
+import Article from "../../layouts/Article.astro";
+
+// [pick, job, why, where] — the first three are our own picks from finishing the story
+const garage: [string, string, string, string][] = [
+  ["Annis Venturas BLVD Elegy '90", "Daily driver (GTA+)", "Fast around the city and narrow enough to squeeze past roadblocks", "GTA+ reward, unlocks in Chapter 3 with an active membership. Comes with the Crosstown Garage on Caledonia Blvd."],
+  ["Emperor Sultan", "Daily driver (no GTA+)", "Same job as the Elegy: quick, AWD and slim enough for the gaps", "Spawns most around Balsero. Moses' Chapter 2 car job can also hand you one to keep."],
+  ["Canis SUV (Mesa or Black Moth Kamacho)", "Storage and the final getaway", "Big trunk, tough body, handles off-road", "Mesa: Mariana County, Mt. Kalaga, Capri. Black Moth Kamacho: a fixed spawn at a remote property in Watson Bay."],
+];
+// [car, Speed, Accel, Asphalt handling, Off-road handling, Strength] from GTABase/MeowDB stat bars (0-10)
+const stats: [string, string, string, string, string, string][] = [
+  ["Emperor Sultan", "4.9", "6.1", "4.4", "4.5", "3.0"],
+  ["Annis '90 Elegy (non-GTA+)", "5.5", "6.4", "4.8", "3.9", "3.0"],
+  ["Canis Black Moth Kamacho", "5.4", "6.9", "3.0", "8.3", "3.7"],
+  ["Canis Mesa", "4.4", "5.4", "3.2", "6.7", "3.0"],
+];
+// [job, pick, where, source note]
+const roles: [string, string, string, string][] = [
+  ["Fastest supercar", "Pegassi Vitello", "Villa garage on Flamingo Pkwy, Waning Sands. You need the Key Cloner from Randy.", "2+ guides"],
+  ["Off-road", "Mer-Can Outlaw", "Cottonmouth Lake, Mariana County", "2+ guides"],
+  ["Boat", "Shitzu Squalo", "Ultimate Edition owners get one. Otherwise Ocean Beach and Washington Beach marinas.", "1 guide"],
+  ["Plane", "Mammoth Dodo seaplane", "Goose Key east coast, south of Capri, north of Lummox County", "1 guide"],
+  ["Tank-like car", "Karin Contender", "Kingfisher hideouts in Grassrivers, registered through Randy's list", "1 guide"],
+  ["Motorcycle", "Nagasaki SFB 1000", "Fastest bike by Speed stat. No storage on bikes.", "Guides disagree on the best bike"],
+];
+const faq = [
+  { q: "What is the best car in GTA 6?", a: "For everyday driving after the story, we use the Annis Venturas BLVD Elegy '90 (a GTA+ reward). It's fast around the city and narrow enough to get past police roadblocks. Without GTA+, the Emperor Sultan does the same job. For outright top speed, the Pegassi Vitello and Progen Emerus have the highest Speed stats." },
+  { q: "Is the Elegy free in GTA 6?", a: "The widebody Venturas BLVD Elegy '90 is a GTA+ reward and unlocks in Chapter 3 if your membership is active. A normal '90 Elegy also spawns in the world (Starfish Island and near Gellhorn Raceway, reportedly) and costs about $14,250 to register." },
+  { q: "Where do you find a Sultan in GTA 6?", a: "The Emperor Sultan spawns most around Balsero. Guides list its price at $5,400. You can also keep the Sultan from Moses' Chapter 2 car job: one guide registered it free, another paid $1,600." },
+  { q: "Which GTA 6 car has the most storage?", a: "Trunks hold 2 to 6 stash bags in what guides have seen so far, and bikes hold none. GTABase lists the Canis Mesa at 6 storage. You can't upgrade a trunk, so pick the car for its trunk." },
+  { q: "What car should you use for the final mission in GTA 6?", a: "We went in with a Canis SUV for the getaway. It has a big trunk for your gear, takes hits and handles off-road. Guides say much of the finale is scripted. Make a manual save and bring body armor and grenades first." },
+];
+---
+<Article
+  image={{ src: "/img/gta-6/gta6-taxi-dirt-road.webp", alt: "A car driving down a dirt road through Leonida's countryside in GTA 6" }}
+  title="GTA 6 Best Cars for Endgame: Elegy, Sultan & Canis Picks by Job"
+  h1="GTA 6 Best Cars for Endgame (Which to Keep)"
+  description="The cars worth registering once you finish GTA 6: the GTA+ Venturas BLVD Elegy or the Sultan for getting around and through roadblocks, a Canis SUV for storage and the final getaway, and the best pick for every other job."
+  published="2026-11-30"
+  crumbs={[{ href: "/gta-6/", label: "GTA 6" }]}
+  faq={faq}
+  sources={[
+    { href: "https://www.gtabase.com/gta-6/vehicles/venturas-blvd-elegy-90", label: "GTABase: Venturas BLVD Elegy '90" },
+    { href: "https://www.dexerto.com/wikis/gta-6/all-gta-plus-rewards/", label: "Dexerto: all GTA+ rewards" },
+    { href: "https://www.gtaboom.com/gta-members-get-an-exclusive-car-and-garage-in-gta-6-c5ae", label: "GTABoom: GTA+ car and garage" },
+    { href: "https://www.gtabase.com/gta-6/vehicles/sultan", label: "GTABase: Sultan" },
+    { href: "https://meowdb.com/gta6/vehicles/emperor-sultan", label: "MeowDB: Emperor Sultan" },
+    { href: "https://meowdb.com/gta6/vehicles/annis-elegy", label: "MeowDB: Annis Elegy" },
+    { href: "https://www.gtabase.com/vehicles/gta-6/mesa", label: "GTABase: Canis Mesa" },
+    { href: "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho", label: "GTABase: Black Moth Kamacho" },
+    { href: "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6", label: "Shacknews: how stash bags work" },
+    { href: "https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/", label: "KeenGamer: trunk storage" },
+    { href: "https://outputlag.com/guides/gta-6-lose-the-cops-wanted-level/", label: "Output Lag: losing the cops" },
+    { href: "https://www.redbull.com/int-en/gta-6-best-vehicles", label: "Red Bull: best vehicles" },
+    { href: "https://www.dexerto.com/wikis/gta-6/best-vehicles/", label: "Dexerto: best vehicles" },
+  ]}
+>
+  <p>Once the story's done, the fastest car on paper isn't the one you'll want to drive every day. These are the cars we kept after finishing GTA 6, picked for the jobs you actually do in free roam: crossing Vice City quickly, getting away from the cops, and carrying your gear.</p>
+  <div class="callout"><p><strong>Quick answer:</strong> drive the <strong>Venturas BLVD Elegy '90</strong> if you have GTA+, or the <strong>Emperor Sultan</strong> if you don't. Both are quick through the city and <strong>narrow enough to slip past roadblocks</strong>. Keep a <strong>Canis SUV</strong> for storage and for the getaway in the final mission.</p></div>
+
+  <h2>Our endgame garage</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Car</th><th>Job</th><th>Why</th><th>Where to get it</th></tr></thead>
+    <tbody>{garage.map(([c, j, w, g]) => <tr><td><strong>{c}</strong></td><td>{j}</td><td>{w}</td><td>{g}</td></tr>)}</tbody>
+  </table></div>
+
+  <h2>1. Venturas BLVD Elegy '90 (GTA+)</h2>
+  <p>This is our everyday car. It's a widebody take on the '90 Annis Elegy: two seats, AWD, quick off the line and very easy to place in traffic. A slim car matters in GTA 6 because police roadblocks and spike strips show up at higher wanted levels. A wide muscle car or SUV hits the parked cruisers, while the Elegy fits through the gaps between them.</p>
+  <ul>
+    <li><strong>How to get it:</strong> it's a GTA+ reward. It unlocks in Chapter 3 if your membership is active, along with the one-car Crosstown Garage on Caledonia Blvd. That garage also has a weapon locker and a fence for stolen goods.</li>
+    <li><strong>Without GTA+:</strong> a normal '90 Elegy reportedly spawns on Starfish Island and near Gellhorn Raceway, with about $14,250 to register. That's not the same car as the widebody version.</li>
+  </ul>
+
+  <h2>2. Emperor Sultan (no GTA+)</h2>
+  <p>The Sultan does the same job without a subscription. It's a four-door AWD sports sedan, so you get two extra seats, and it's narrow enough to get past roadblocks too. On the stat bars it's slower than the Elegy stock, but guides report that a full street build takes its Speed up to about 8.4, for roughly $23,000–26,000 in parts.</p>
+  <ul>
+    <li><strong>Where:</strong> spawns most around Balsero. Guides list its price at $5,400.</li>
+    <li><strong>Moses' Sultan:</strong> you can keep the Sultan from Moses' Chapter 2 car job. One guide paid $1,600 to register it, another got it free. See the <a href="/gta-6/fastest-cars/">fastest cars guide</a> for how registering with Moses works.</li>
+  </ul>
+
+  <h2>3. A Canis SUV for storage and the final getaway</h2>
+  <p>You can store stash bags, weapons and outfits in a registered car's trunk. Trunk size depends on the car: guides have seen 2 to 6 bags, motorcycles hold none, and you can't upgrade a trunk. So keep one big, tough car as a rolling stash. Ours is a Canis.</p>
+  <ul>
+    <li><strong>Canis Mesa:</strong> 6 storage slots per GTABase, the most anyone has listed so far. Spawns in Mariana County, around Mt. Kalaga and Capri.</li>
+    <li><strong>Canis Black Moth Kamacho:</strong> the better driver. It has the best acceleration and off-road handling of the three, and it's the toughest. It's a fixed spawn at a remote property in Watson Bay, and its modern security may need the Key Cloner.</li>
+    <li><strong>Final mission:</strong> we took the Canis as our getaway car. Spoiler-free advice: fill the trunk, make a manual save, and bring body armor and grenades.</li>
+  </ul>
+  <p><small>Only registered cars let you swap loadouts and outfits from the trunk. Anything in a stolen car's trunk is lost if you're killed or busted.</small></p>
+
+  <h2>Stats compared</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Car</th><th>Speed</th><th>Accel</th><th>Handling (road)</th><th>Handling (off-road)</th><th>Strength</th></tr></thead>
+    <tbody>{stats.map(([c, ...v]) => <tr><td><strong>{c}</strong></td>{v.map((x) => <td>{x}</td>)}</tr>)}</tbody>
+  </table></div>
+  <p><small>Stock stat bars out of 10, as reported by GTABase and MeowDB. The GTA+ Venturas BLVD Elegy's stats haven't been published yet. The Sultan's numbers match across both sites. The other rows come from one site each.</small></p>
+
+  <h2>Best car for every other job</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Job</th><th>Pick</th><th>Where</th><th>Confidence</th></tr></thead>
+    <tbody>{roles.map(([j, p, w, s]) => <tr><td>{j}</td><td><strong>{p}</strong></td><td>{w}</td><td><small>{s}</small></td></tr>)}</tbody>
+  </table></div>
+
+  <h2>Getting away from the cops</h2>
+  <ul>
+    <li><strong>Avoid long straight roads</strong> when you have a high wanted level. That's where roadblocks and spike strips are set up. A narrow car like the Elegy or Sultan gets through the gaps.</li>
+    <li><strong>Police remember your car.</strong> They track clues like your car, outfit and weapon. Swapping cars or getting a respray clears the car clue. At 6 stars swapping cars no longer helps.</li>
+    <li><strong>Watch for trackers.</strong> Cars with an advanced tracker call the police if you slow down for about 5 seconds. Register your keepers so you aren't driving tracked cars.</li>
+  </ul>
+
+  <p>More: <a href="/gta-6/endgame-build/">the best endgame build</a> (weapons, stats and loadout), the <a href="/gta-6/fastest-cars/">fastest cars by Speed stat</a>, and the <a href="/gta-6/stash-bag-glitch/">stash bag glitch</a> for filling that trunk.</p>
+  <p><small>Our picks come from prestonzen's own playthrough. Stats, locations and prices are from the guides listed below.</small></p>
+</Article>
