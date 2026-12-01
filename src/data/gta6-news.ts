@@ -12,6 +12,14 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    date: "2026-11-30",
+    title: "Update 01.003.000 fixes 100+ bugs, stuck weather and a wrong Xbox frame rate",
+    summary: "Rockstar's second post-launch update lists more than 100 fixes across ten areas, led by issues that blocked progress in several chapters. It also covers weather that stuck or changed too fast, time of day not advancing in Chapter 2, crashes, black screens and missing audio. On Xbox Series X|S it fixes a wrong frame rate after resuming the game. Reported sizes are about 1.2 GB on PS5 and 2.3 GB on Xbox, and it rolled out in waves. It adds no new content and no 60 fps mode.",
+    confirmed: "reported",
+    sources: ["https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/", "https://mp1st.com/title-updates-and-patches/gta-6-update-1-003-released-on-november-30", "https://insider-gaming.com/gta-6-patch-notes-today-update/"],
+    href: "/gta-6/preload/",
+  },
+  {
     date: "2026-11-23",
     title: "First post-launch update, 01.002.002, fixes crashes, autosave and missed phone calls",
     summary: "Rockstar's first update since launch lists seven fixes: several crashes, weather that stayed the same too long, autosave problems that cost some players progress, story and mission phone calls that failed to trigger, a wanted level that wouldn't clear, the unusable gym deadlift bar, and partners not handing over bags to sell to fences. It's roughly 600 MB on PS5 and 1.6 GB on Xbox. The notes don't mention performance or frame rate.",
