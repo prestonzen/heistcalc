@@ -12,6 +12,14 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    date: "2026-12-08",
+    title: "Update 01.003.001 unsticks three missions and improves autosave",
+    summary: "Rockstar's third post-launch update targets Fully Catered (no longer listed twice or crashing on completion), Power Play (photographing objective items and the whiteboard work again) and The Cartel Heist (explosive bags return to the van after you die). General fixes cover autosave reliability, a heat haze glitch, merged or invisible character models, getting stuck in Joey's Mod Shop, wanted levels not applying and some text and pop-in issues. Outlets disagree on the download size, so we're not quoting one. It adds no new content and no 60 fps mode.",
+    confirmed: "reported",
+    sources: ["https://gamerant.com/gta-6-update-patch-notes-december-8-2026/", "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/", "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes", "https://www.trueachievements.com/news/gta-6-update-patch-notes-december-8-2026"],
+    href: "/gta-6/preload/",
+  },
+  {
     date: "2026-11-30",
     title: "Update 01.003.000 fixes 100+ bugs, stuck weather and a wrong Xbox frame rate",
     summary: "Rockstar's second post-launch update lists more than 100 fixes across ten areas, led by issues that blocked progress in several chapters. It also covers weather that stuck or changed too fast, time of day not advancing in Chapter 2, crashes, black screens and missing audio. On Xbox Series X|S it fixes a wrong frame rate after resuming the game. Reported sizes are about 1.2 GB on PS5 and 2.3 GB on Xbox, and it rolled out in waves. It adds no new content and no 60 fps mode.",
