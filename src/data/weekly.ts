@@ -23,6 +23,111 @@ export interface Week {
 
 export const WEEKS: Week[] = [
   {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "title": "Aviation Week: 4X Junk Energy Skydives and 3X Project Overthrow",
+    "summary": "Junk Energy Skydives pay quadruple and Project Overthrow missions pay triple, with several other activities doubled. The Mammoth Avenger is discounted by 40%, and the Lampadati Tigon is on the Lucky Wheel podium.",
+    "bonuses": [
+      {
+        "activity": "Junk Energy Skydives",
+        "reward": "4X GTA$ and RP"
+      },
+      {
+        "activity": "Project Overthrow Missions",
+        "reward": "3X GTA$ and RP"
+      },
+      {
+        "activity": "Air Freight Cargo Sell Missions",
+        "reward": "2X GTA$ and RP"
+      },
+      {
+        "activity": "LSA Operations",
+        "reward": "2X GTA$ and RP"
+      },
+      {
+        "activity": "Flight School Lessons",
+        "reward": "2X GTA$ and RP"
+      },
+      {
+        "activity": "Stockpile",
+        "reward": "2X GTA$ and RP"
+      },
+      {
+        "activity": "Community Race Series",
+        "reward": "2X GTA$ and RP"
+      },
+      {
+        "activity": "Weekly Challenge: complete one Project Overthrow mission",
+        "reward": "GTA$100,000"
+      }
+    ],
+    "heistNotes": [
+      "Kortz Center Heist primary targets this week: Trust, Brother Brother and The Girl With the Pearl Necklace. No heist bonus is listed."
+    ],
+    "discounts": [
+      {
+        "item": "Mammoth Avenger and Avenger upgrades",
+        "off": "40%"
+      },
+      {
+        "item": "Lampadati Cinquemila",
+        "off": "30%"
+      },
+      {
+        "item": "Dinka RT3000",
+        "off": "30%"
+      },
+      {
+        "item": "Fathom FR36",
+        "off": "30%"
+      },
+      {
+        "item": "Vapid GB200",
+        "off": "30%"
+      },
+      {
+        "item": "Zirconium Journey II",
+        "off": "30%"
+      },
+      {
+        "item": "Bravado Gauntlet Hellfire",
+        "off": "30%"
+      },
+      {
+        "item": "Coil Brawler",
+        "off": "30%"
+      },
+      {
+        "item": "Lampadati Casco",
+        "off": "30%"
+      }
+    ],
+    "podium": "Lampadati Tigon",
+    "prizeRide": "Truffade Z-Type: place top 5 in the LS Car Meet Series",
+    "salvageYard": [
+      "The Gangbanger Robbery: Albany Brigham",
+      "The Cargo Ship Robbery: Bravado Gauntlet Hellfire",
+      "The Duggan Robbery: Vysser Neo"
+    ],
+    "events": [
+      "FIB Priority File: The Brute Force File.",
+      "Premium Race: Cutting Coroners (Supers). Time Trial: Down Chiliad. HSW Time Trial: Pacific Bluffs to Mount Gordo.",
+      "HSW Test Ride: Benefactor Stirling GT.",
+      "Gun Van: Battle Rifle 30% off."
+    ],
+    "gtaPlus": [
+      "Free Gun Van weapons, including the Combat Shotgun and Railgun",
+      "20% off Gun Van weapons",
+      "Two Lucky Wheel spins per 24 hours"
+    ],
+    "pantherGuaranteed": null,
+    "confirmedBy": "third-party",
+    "sources": [
+      "https://www.igrandtheftauto.com/gtaonline/news/this-week-in-gta-online-december-10-16-2026",
+      "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates"
+    ]
+  },
+  {
     "start": "2026-11-12",
     "end": "2026-11-18",
     "title": "Last Event Week Before GTA VI: 4X Freemode Challenges and New Kortz Center Targets",
